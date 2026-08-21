@@ -14,7 +14,7 @@ export default function HeatSection() {
     <section className="nagpur-heat-section relative w-full border-t border-white/10">
       <div className="container-lux relative py-16 sm:py-20 lg:py-28">
         <div className="grid gap-10 lg:grid-cols-[13fr_12fr] lg:gap-16">
-          <Reveal className="relative order-2 aspect-[3/2] w-full self-center overflow-hidden rounded-2xl border border-white/10 lg:order-1">
+          <Reveal className="relative order-2 aspect-[3/2] w-full self-center overflow-hidden rounded-2xl border border-white/10">
             <Image
               src="/images/nagpur2.png"
               alt="Cars, an auto-rickshaw and a bus in daytime traffic near Nagpur's landmark arch under bright sun"
@@ -25,7 +25,7 @@ export default function HeatSection() {
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
           </Reveal>
-          <div className="order-1 lg:order-2">
+          <div className="order-1">
             <Reveal as="p" className="eyebrow text-kool">
               Built for Nagpur Roads &amp; Weather
             </Reveal>
