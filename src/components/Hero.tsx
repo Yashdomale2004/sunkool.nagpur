@@ -17,19 +17,18 @@ export default function Hero() {
         </div>
         <div className="city-hero-content">
           <div className="hero-reveal">
-            <h1 className="hero-headline headline" style={{ filter: "drop-shadow(0 2px 24px rgba(0,0,0,0.85))" }}>
-              <span className="text-gradient-electric">Car Window Film in</span>{" "}
-              <span className="text-sun inline-flex items-center">
-                Nagpur
-                <Image
-                  src="/images/orange.png"
-                  alt=""
-                  width={76}
-                  height={76}
-                  className="-ml-1 inline-block h-[1.4em] w-[1.4em] shrink-0 object-contain align-middle"
-                  style={{ filter: "drop-shadow(0 2px 12px rgba(0,0,0,0.6))" }}
-                />
-              </span>
+            <h1
+              className="hero-headline headline flex flex-nowrap items-end justify-center gap-x-3 gap-y-1"
+              style={{ filter: "drop-shadow(0 2px 24px rgba(0,0,0,0.85))" }}
+            >
+              <span className="text-gradient-electric">Car Window Film in</span>
+              <Image
+                src="/images/nagpur3.png"
+                alt="Nagpur"
+                width={628}
+                height={109}
+                className="h-[0.8em] w-auto shrink-0 -translate-y-1 object-contain"
+              />
             </h1>
             <p className="hero-subtext font-bold text-white" style={{ filter: "drop-shadow(0 2px 12px rgba(0,0,0,0.75))" }}>
               Nagpur&apos;s scorching summers can overheat your cabin, create glare, and fade your interiors. SUNKOOL

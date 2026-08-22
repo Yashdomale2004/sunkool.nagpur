@@ -15,7 +15,7 @@ export default function ComparisonSection() {
           >
             <span className="text-sun">Reduced Glare.</span> <span className="text-gradient-electric">Cooler Cabin.</span>
           </Reveal>
-          <p className="text-[16px] leading-relaxed text-silver-soft sm:text-[18px] lg:text-[19px] mx-auto mt-6 max-w-[560px]">
+          <p className="text-[16px] font-bold leading-relaxed text-silver-soft sm:text-[18px] lg:text-[19px] mx-auto mt-6 max-w-[560px]">
             Drag the slider to see how SUNKOOL nano-ceramic film changes the light coming through the glass.
           </p>
         </div>

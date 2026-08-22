@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import Reveal from "./Reveal";
 import GlowCard from "./GlowCard";
 import {
@@ -60,55 +59,56 @@ export default function NanoSection() {
         }}
       />
       <div className="mx-auto w-full max-w-[1400px] px-6 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-28">
-        <div className="grid gap-12 lg:grid-cols-[43fr_57fr] lg:gap-16">
-          <div>
-            <Reveal as="p" className="eyebrow text-white">
-              Why SUNKOOL for Car Window Film in Nagpur?
-            </Reveal>
-            <Reveal
-              as="h2"
-              className="headline text-gradient-silver text-balance mt-4 text-[clamp(42px,4vw,64px)]"
-            >
-              <span className="text-sun">More Than Just</span>
-              <br />
-              <span className="text-gradient-electric">Dark Glass.</span>
-            </Reveal>
-            <p className="text-[16px] leading-relaxed text-silver-soft sm:text-[18px] lg:text-[19px] mt-6">
-              SUNKOOL does not only focus on Nagpur; the India office of the company is based in Congress Nagar,
-              Nagpur, Maharashtra. This makes it possible for customers in Nagpur to get immediate assistance from
-              the SUNKOOL team in selecting their preferred films and installing them.
-            </p>
-            <p className="text-[16px] leading-relaxed text-silver-soft sm:text-[18px] lg:text-[19px] mt-4">
-              Dark glass tint is not the same as the new age nano-ceramic window film. Nano-ceramic films
-              incorporate ceramic nanoparticles into the film itself in order to block IR rays. SUNKOOL refers to
-              their window films as a multi-layer film, consisting of an anti-scratch coating, UV absorber
-              coating, nano-ceramic IR coating and optical adhesive coating.
-            </p>
-            <Reveal className="mt-10 grid gap-5 sm:grid-cols-2" stagger>
-              {cards.map(({ icon: Icon, title, body }) => (
-                <GlowCard key={title} className="rounded-2xl border border-white/10 bg-white/[0.03] p-7">
-                  <span className="glow-card-icon text-kool">
-                    <Icon />
-                  </span>
-                  <p className="text-gradient-silver mt-4 font-display text-lg font-semibold sm:text-xl">{title}</p>
-                  <p className="mt-2 text-[15px] leading-relaxed text-silver-soft sm:text-base sm:line-clamp-2 lg:line-clamp-1">
-                    {body}
-                  </p>
-                </GlowCard>
-              ))}
-            </Reveal>
-          </div>
-          <div className="nano-image-frame relative flex min-h-[300px] w-full items-center justify-center overflow-hidden rounded-3xl border border-white/10 bg-black p-4 sm:min-h-[560px] sm:p-8 lg:h-full lg:min-h-[640px] lg:p-10">
-            <div className="nano-image-inner relative h-full max-h-[760px] w-full max-w-[820px]">
-              <Image
-                src="/images/layer.png"
-                alt="Exploded view of the SUNKOOL nano-ceramic film's layers: anti-scratch coating, UV absorber coating, nano-ceramic IR coating and optical adhesive coating"
-                loading="lazy"
-                fill
-                sizes="(min-width: 1024px) 57vw, 95vw"
-                className="object-contain"
-              />
-            </div>
+        <Reveal as="p" className="eyebrow text-white">
+          Why SUNKOOL for Car Window Film in Nagpur?
+        </Reveal>
+        <Reveal
+          as="h2"
+          className="headline text-gradient-silver text-balance mt-4 text-[clamp(42px,4vw,64px)]"
+        >
+          <span className="text-sun">More Than Just</span>
+          <br />
+          <span className="text-gradient-electric">Dark Glass.</span>
+        </Reveal>
+        <p className="text-[16px] font-bold leading-relaxed text-silver-soft sm:text-[18px] lg:text-[19px] mt-6">
+          SUNKOOL does not only focus on Nagpur; the India office of the company is based in Congress Nagar,
+          Nagpur, Maharashtra. This makes it possible for customers in Nagpur to get immediate assistance from
+          the SUNKOOL team in selecting their preferred films and installing them.
+        </p>
+        <p className="text-[16px] font-bold leading-relaxed text-silver-soft sm:text-[18px] lg:text-[19px] mt-4">
+          Dark glass tint is not the same as the new age nano-ceramic window film. Nano-ceramic films
+          incorporate ceramic nanoparticles into the film itself in order to block IR rays. SUNKOOL refers to
+          their window films as a multi-layer film, consisting of an anti-scratch coating, UV absorber
+          coating, nano-ceramic IR coating and optical adhesive coating.
+        </p>
+        <div className="mt-10 grid gap-12 lg:grid-cols-[54fr_46fr] lg:gap-16">
+          <Reveal className="grid gap-5 sm:grid-cols-2" stagger>
+            {cards.map(({ icon: Icon, title, body }, index) => (
+              <GlowCard
+                key={title}
+                className={`rounded-2xl border border-white/10 bg-white/[0.03] p-7 ${
+                  index === cards.length - 1 ? "sm:col-span-2 sm:mx-auto sm:w-full sm:max-w-[calc(50%-10px)]" : ""
+                }`}
+              >
+                <span className="glow-card-icon text-kool">
+                  <Icon />
+                </span>
+                <p className="text-gradient-silver mt-4 font-display text-lg font-bold sm:text-xl">{title}</p>
+                <p className="mt-2 text-[15px] font-bold leading-relaxed text-silver-soft sm:text-base">
+                  {body}
+                </p>
+              </GlowCard>
+            ))}
+          </Reveal>
+          <div className="nano-image-frame relative h-[473px] w-full max-w-[840px] self-start overflow-hidden rounded-3xl border border-white/10 bg-black lg:justify-self-center">
+            <Image
+              src="/images/layer.png"
+              alt="Exploded view of the SUNKOOL nano-ceramic film's layers: anti-scratch coating, UV absorber coating, nano-ceramic IR coating and optical adhesive coating"
+              loading="lazy"
+              fill
+              sizes="(min-width: 1024px) 56vw, 90vw"
+              className="object-contain"
+            />
           </div>
         </div>
 
@@ -129,9 +129,14 @@ export default function NanoSection() {
           *SUNKOOL states that these values are based on routinely accumulated quality-control data and may vary
           between batches.
         </p>
-        <Link href="/contact" className="mt-6 inline-flex items-center text-base font-semibold text-kool transition-colors hover:text-glow">
+        <a
+          href="https://www.sunkool.in/window-film"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-6 inline-flex items-center text-base font-semibold text-kool transition-colors hover:text-glow"
+        >
           Explore SUNKOOL Window Films →
-        </Link>
+        </a>
       </div>
     </section>
   );

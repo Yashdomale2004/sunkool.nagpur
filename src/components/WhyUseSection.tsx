@@ -39,24 +39,24 @@ export default function WhyUseSection() {
   return (
     <section className="relative w-full bg-black">
       <div className="container-lux py-16 sm:py-20 lg:py-28">
-        <Reveal as="p" className="eyebrow text-gradient-sun">
+        <Reveal as="p" className="eyebrow text-center text-gradient-sun">
           Nagpur Heat Protection
         </Reveal>
-        <Reveal as="h2" className="text-gradient-sun headline text-balance mt-4 text-[clamp(42px,4vw,64px)]">
+        <Reveal as="h2" className="text-gradient-sun headline text-balance mt-4 text-center text-[clamp(42px,4vw,64px)]">
           Why Use Car <span className="text-gradient-electric">Window Film in Nagpur?</span>
         </Reveal>
-        <p className="text-[16px] leading-relaxed text-silver-soft sm:text-[18px] lg:text-[19px] mt-6 max-w-[760px]">
+        <p className="text-[16px] font-bold leading-relaxed text-silver-soft sm:text-[18px] lg:text-[19px] mt-6">
           The warm climate of Nagpur can cause your car cabin to become too hot, particularly if you park your car
           outside or drive during the hottest part of the day. Sunlight can make the interior warmer, produce glare
           while driving, and contribute to fading of your car&apos;s interior over time. SUNKOOL nano-ceramic
           window films are designed to block solar heat and infrared energy without compromising visibility and
           signals.
         </p>
-        <p className="text-[16px] leading-relaxed text-silver-soft sm:text-[18px] lg:text-[19px] mt-4 max-w-[760px]">
+        <p className="text-[16px] font-bold leading-relaxed text-silver-soft sm:text-[18px] lg:text-[19px] mt-4">
           For those searching for car window film Nagpur, ceramic window film, or heat rejection car film, SUNKOOL
           provides film options according to your specific needs.
         </p>
-        <p className="text-[16px] leading-relaxed text-silver-soft sm:text-[18px] lg:text-[19px] mt-4 max-w-[760px]">
+        <p className="text-[16px] font-bold leading-relaxed text-silver-soft sm:text-[18px] lg:text-[19px] mt-4">
           Nagpur&apos;s intense sunlight makes heat management a critical factor to consider when driving on a daily
           basis. A good window film can come in handy in solving some of the following challenges:
         </p>
@@ -67,7 +67,7 @@ export default function WhyUseSection() {
                 <Icon />
               </span>
               <p className="text-gradient-silver mt-4 font-display text-lg font-semibold sm:text-xl">{title}</p>
-              <p className="mt-2 text-[15px] leading-relaxed text-white/85 sm:text-base">{body}</p>
+              <p className="mt-2 text-[15px] font-bold leading-relaxed text-white/85 sm:text-base">{body}</p>
             </GlowCard>
           ))}
         </div>

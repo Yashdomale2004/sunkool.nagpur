@@ -13,45 +13,38 @@ export default function HeatSection() {
   return (
     <section className="nagpur-heat-section relative w-full border-t border-white/10">
       <div className="container-lux relative py-16 sm:py-20 lg:py-28">
-        <div className="grid gap-10 lg:grid-cols-[13fr_12fr] lg:gap-16">
-          <Reveal className="relative order-2 aspect-[3/2] w-full self-center overflow-hidden rounded-2xl border border-white/10">
+        <Reveal as="p" className="eyebrow text-center text-kool">
+          Built for Nagpur Roads &amp; Weather
+        </Reveal>
+        <Reveal
+          as="h2"
+          className="headline text-gradient-silver text-balance mt-4 text-center text-[clamp(42px,4vw,64px)]"
+        >
+          <span className="block">
+            <span className="text-heat">Nagpur</span> <span className="text-heat">Heat?</span>
+          </span>
+          <span className="mt-2 block">
+            <span className="text-gradient-electric">Control It With</span>{" "}
             <Image
-              src="/images/nagpur2.png"
-              alt="Cars, an auto-rickshaw and a bus in daytime traffic near Nagpur's landmark arch under bright sun"
+              src="/images/logo-mark.png"
+              alt="Sunkool"
+              width={613}
+              height={123}
               loading="lazy"
-              fill
-              sizes="100vw"
-              className="object-contain"
+              className="inline-block h-[0.85em] w-auto align-baseline"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
-          </Reveal>
-          <div className="order-1">
-            <Reveal as="p" className="eyebrow text-kool">
-              Built for Nagpur Roads &amp; Weather
-            </Reveal>
-            <Reveal
-              as="h2"
-              className="headline text-gradient-silver text-balance mt-4 text-[clamp(42px,4vw,64px)]"
-            >
-              <span className="text-heat">Nagpur</span> <span className="text-heat">Heat?</span>{" "}
-              <span className="text-gradient-electric">Control It With</span>{" "}
-              <Image
-                src="/images/logo-mark.png"
-                alt="Sunkool"
-                width={613}
-                height={123}
-                loading="lazy"
-                className="inline-block h-[0.85em] w-auto align-baseline"
-              />
-            </Reveal>
-            <p className="text-[16px] leading-relaxed text-silver-soft sm:text-[18px] lg:text-[19px] mt-6">
-              Whether you&apos;re driving into the city, parking your car out in the open throughout the day or
-              driving long distances on highways, too much sunlight will certainly create discomfort within the
-              interior. SUNKOOL window film aims to solve the three issues most drivers want addressed in their
-              car — heat, glare and everyday comfort. There are also high-VLT versions available which don&apos;t
-              necessarily have to be too dark.
-            </p>
-            <Reveal className="mt-8 grid grid-cols-2 gap-6" stagger>
+          </span>
+        </Reveal>
+        <p className="text-[16px] font-bold leading-relaxed text-silver-soft sm:text-[18px] lg:text-[19px] mt-6">
+          Whether you&apos;re driving into the city, parking your car out in the open throughout the day or
+          driving long distances on highways, too much sunlight will certainly create discomfort within the
+          interior. SUNKOOL window film aims to solve the three issues most drivers want addressed in their
+          car — heat, glare and everyday comfort. There are also high-VLT versions available which don&apos;t
+          necessarily have to be too dark.
+        </p>
+        <div className="mt-10 grid gap-10 lg:grid-cols-[13fr_12fr] lg:gap-16">
+          <div className="order-1 self-end">
+            <Reveal className="grid grid-cols-2 gap-6" stagger>
               {bullets.map(({ icon: Icon, text }) => (
                 <div key={text}>
                   <span className="text-kool">
@@ -68,6 +61,17 @@ export default function HeatSection() {
               Heat Reduction. Glare Reduction. Comfort.
             </p>
           </div>
+          <Reveal className="relative order-2 aspect-[3/2] w-full self-end overflow-hidden rounded-2xl border border-white/10">
+            <Image
+              src="/images/nagpur2.png"
+              alt="Cars, an auto-rickshaw and a bus in daytime traffic near Nagpur's landmark arch under bright sun"
+              loading="lazy"
+              fill
+              sizes="100vw"
+              className="object-contain"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
+          </Reveal>
         </div>
       </div>
     </section>

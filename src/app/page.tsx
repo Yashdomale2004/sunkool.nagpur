@@ -9,7 +9,6 @@ import InstallationSection from "@/components/InstallationSection";
 import InstallerSection from "@/components/InstallerSection";
 import GetStartedSection from "@/components/GetStartedSection";
 import FAQSection from "@/components/FAQSection";
-import FinalCTASection from "@/components/FinalCTASection";
 import { faqs } from "@/lib/faqs";
 
 const jsonLd = {
@@ -91,7 +90,6 @@ export default function Home() {
       <InstallerSection />
       <GetStartedSection />
       <FAQSection />
-      <FinalCTASection />
     </>
   );
 }

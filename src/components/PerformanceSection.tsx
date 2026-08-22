@@ -75,8 +75,8 @@ export default function PerformanceSection() {
               <span className="text-kool mb-3 flex justify-center">
                 <Icon />
               </span>
-              <p className="text-gradient-silver font-display text-[15px] font-semibold sm:text-base">{title}</p>
-              <p className="mt-1 text-[15px] leading-relaxed text-silver-soft">{body}</p>
+              <p className="text-gradient-silver font-display text-[15px] font-bold sm:text-base">{title}</p>
+              <p className="mt-1 text-[15px] font-bold leading-relaxed text-silver-soft">{body}</p>
             </GlowCard>
           ))}
         </Reveal>
@@ -85,7 +85,7 @@ export default function PerformanceSection() {
           {glossary.map(({ term, body }) => (
             <GlowCard key={term} className="rounded-2xl border border-white/10 bg-white/[0.03] p-6">
               <p className="font-display text-[15px] font-bold text-kool sm:text-base">{term}</p>
-              <p className="mt-1 text-[15px] leading-relaxed text-silver-soft">{body}</p>
+              <p className="mt-1 text-[15px] font-bold leading-relaxed text-silver-soft">{body}</p>
             </GlowCard>
           ))}
         </Reveal>

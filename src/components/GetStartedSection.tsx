@@ -1,4 +1,3 @@
-import Link from "next/link";
 import Reveal from "./Reveal";
 import PSIcon from "./PSIcon";
 import { StatNumber, StatRange } from "./CountUp";
@@ -18,7 +17,7 @@ export default function GetStartedSection() {
               <br />
               <span className="text-gradient-electric">Film in Nagpur</span>
             </h2>
-            <p className="text-[16px] leading-relaxed text-silver-soft sm:text-[18px] lg:text-[19px] mt-6 max-w-[620px]">
+            <p className="text-[16px] font-bold leading-relaxed text-silver-soft sm:text-[18px] lg:text-[19px] mt-6 max-w-[620px]">
               Wanting to install car window film in Nagpur? SUNKOOL provides nano-ceramic window films tailored to
               their heat rejection, UV blocking, visibility and signal-safety properties. Don&apos;t just choose a
               film by judging its darkness — go by its VLT, TSER, IR rejection, UV rejection and vehicle
@@ -26,18 +25,14 @@ export default function GetStartedSection() {
               select the right option.
             </p>
             <div className="mt-8 flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:gap-5">
-              <Link
-                href="/contact"
+              <a
+                href="https://www.sunkool.in/contact"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-kool px-8 py-3.5 font-display text-base font-semibold text-black transition-[transform,box-shadow,background-color] duration-300 ease-[var(--ease-lux)] hover:-translate-y-0.5 hover:bg-glow hover:shadow-xl hover:shadow-kool/30 focus:outline-none focus-visible:ring-2 focus-visible:ring-kool/60 focus-visible:ring-offset-2 focus-visible:ring-offset-black sm:w-auto"
               >
                 Get a Film Recommendation →
-              </Link>
-              <Link
-                href="/contact"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-kool bg-black/40 px-8 py-3.5 font-display text-base font-semibold text-kool transition-[transform,box-shadow,background-color] duration-300 ease-[var(--ease-lux)] hover:-translate-y-0.5 hover:bg-kool/10 hover:shadow-lg hover:shadow-kool/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-kool/60 focus-visible:ring-offset-2 focus-visible:ring-offset-black sm:w-auto"
-              >
-                Contact SUNKOOL →
-              </Link>
+              </a>
             </div>
           </Reveal>
 
