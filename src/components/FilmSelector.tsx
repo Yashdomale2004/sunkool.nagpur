@@ -93,13 +93,13 @@ export default function FilmSelector() {
                 </p>
                 <StatNumber target={active.tser} suffix="%" ariaLabel={`${active.tser} percent`} className="mt-3 justify-center text-[26px] font-extrabold leading-none sm:text-[28px]" />
               </GlowCard>
-              <GlowCard className="order-5 flex min-h-[92px] flex-col justify-center rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 sm:min-h-[112px] sm:py-4 lg:order-none">
+              <GlowCard className="order-5 flex min-h-[92px] flex-col items-center justify-center text-center rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 sm:min-h-[112px] sm:items-start sm:py-4 sm:text-left lg:order-none">
                 <span className="glow-card-icon text-kool">
                   <IconHeatThermo size={22} />
                 </span>
                 <p className="mt-2 text-[14px] font-medium leading-snug text-white sm:text-[15px]">High Heat Rejection</p>
               </GlowCard>
-              <GlowCard className="order-6 flex min-h-[92px] flex-col justify-center rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 sm:min-h-[112px] sm:py-4 lg:order-none">
+              <GlowCard className="order-6 flex min-h-[92px] flex-col items-center justify-center text-center rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 sm:min-h-[112px] sm:items-start sm:py-4 sm:text-left lg:order-none">
                 <span className="glow-card-icon text-kool">
                   <IconUVShield size={22} />
                 </span>
@@ -118,13 +118,13 @@ export default function FilmSelector() {
                 </p>
                 <StatNumber target={active.uv} suffix="%" ariaLabel={`${active.uv} percent`} className="mt-3 justify-center text-[26px] font-extrabold leading-none sm:text-[28px]" />
               </GlowCard>
-              <GlowCard className="order-7 flex min-h-[92px] flex-col justify-center rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 sm:min-h-[112px] sm:py-4 lg:order-none">
+              <GlowCard className="order-7 flex min-h-[92px] flex-col items-center justify-center text-center rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 sm:min-h-[112px] sm:items-start sm:py-4 sm:text-left lg:order-none">
                 <span className="glow-card-icon text-kool">
                   <IconSignalBars size={22} />
                 </span>
                 <p className="mt-2 text-[14px] font-medium leading-snug text-white sm:text-[15px]">No Signal Interference</p>
               </GlowCard>
-              <GlowCard className="order-8 flex min-h-[92px] flex-col justify-center rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 sm:min-h-[112px] sm:py-4 lg:order-none">
+              <GlowCard className="order-8 flex min-h-[92px] flex-col items-center justify-center text-center rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 sm:min-h-[112px] sm:items-start sm:py-4 sm:text-left lg:order-none">
                 <span className="glow-card-icon text-kool">
                   <IconEye size={22} />
                 </span>

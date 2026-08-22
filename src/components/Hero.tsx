@@ -18,7 +18,7 @@ export default function Hero() {
         <div className="city-hero-content">
           <div className="hero-reveal">
             <h1
-              className="hero-headline headline flex flex-nowrap items-end justify-center gap-x-3 gap-y-1"
+              className="hero-headline headline flex flex-wrap md:flex-nowrap items-end justify-center gap-x-3 gap-y-1"
               style={{ filter: "drop-shadow(0 2px 24px rgba(0,0,0,0.85))" }}
             >
               <span className="text-gradient-electric">Car Window Film in</span>
