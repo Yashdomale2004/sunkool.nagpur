@@ -41,8 +41,9 @@ export function useGeolocation() {
 
     setState({ status: "locating", city: null });
 
-    // Only called on user click — triggers the browser's native permission
-    // prompt. Never called automatically on mount.
+    // Only called on user click — triggers the browser's own native
+    // permission prompt. Never called automatically on mount, and no
+    // custom UI is drawn to imitate that prompt.
     navigator.geolocation.getCurrentPosition(
       async (position) => {
         const city = await reverseGeocodeCity(
@@ -58,9 +59,5 @@ export function useGeolocation() {
     );
   }, []);
 
-  const denyLocation = useCallback(() => {
-    setState({ status: "error", city: null });
-  }, []);
-
-  return { ...state, requestLocation, denyLocation };
+  return { ...state, requestLocation };
 }
